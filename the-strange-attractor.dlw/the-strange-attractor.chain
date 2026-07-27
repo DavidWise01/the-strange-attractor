@@ -2,8 +2,8 @@ ROOT0-DLW-CHAIN-v1
 index : 1612
 slug  : the-strange-attractor
 seal  : d24c582b099150955b0302b299bf89b2d94930bb0b4a9e5e326a4596380b28fc
-prev  : 8ac577ec160853da961d73ad7a207e4bb0930eadd39eafcb9fa64fe4e028e98d
-link  : 997eb7f71193d40dcd3fc90629b976ff0ceac54951c08330972bb3d97c072a1d
-head  : 997eb7f71193d40dcd3fc90629b976ff0ceac54951c08330972bb3d97c072a1d
+prev  : 50f7cd116051074ba3ae7d30672ea0a0e9ac7c44a59e6bd6b4bfefd85fad78fc
+link  : 709b26284738d4d15496b067f25d6f49b14820df31f565b6f804d550bc28771d
+head  : ff83cf2ae0b77356004d66719cb135a70517274bd23eb53d5f83516e011e76ed
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
